@@ -1,0 +1,84 @@
+/*
+ * Paketin kendi derlenmis CSS'i.
+ * scripts/scope-css.mjs tum kurallari .mpp-root altina alir; host uygulamanin
+ * Tailwind kurulumuna veya global stillerine ihtiyac duyulmaz.
+ */
+@import "tailwindcss" source(none);
+
+@source "../react";
+
+@custom-variant dark (&:where(.mpp-dark, .mpp-dark *));
+
+/* Varsayilan (koyu) tema ve yazi tipi degiskenleri */
+.mpp-root {
+  --mpp-font-ui: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --mpp-font-code: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --mpp-editor-bg: #1e1e1e;
+  --mpp-editor-header: #252526;
+  --mpp-editor-border: #3c3c3c;
+  --mpp-editor-text: #cccccc;
+  --mpp-editor-muted: #6a9955;
+  --mpp-editor-accent: #4fc1ff;
+}
+
+/*
+ * Acik tema: panel koyu tema icin yazildigindan gri skalasi ters cevrilir,
+ * acik tonlu renkli yazilar beyaz zeminde okunur olacak sekilde koyulastirilir.
+ */
+.mpp-light {
+  color-scheme: light;
+  --color-white: oklch(21% 0.034 264.665);
+  --color-gray-950: oklch(98.5% 0.002 247.839);
+  --color-gray-900: oklch(100% 0 0);
+  --color-gray-800: oklch(96.7% 0.003 264.542);
+  --color-gray-700: oklch(92.8% 0.006 264.531);
+  --color-gray-600: oklch(87.2% 0.01 258.338);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-400: oklch(44.6% 0.03 256.802);
+  --color-gray-300: oklch(37.3% 0.034 259.733);
+  --color-gray-200: oklch(27.8% 0.033 256.848);
+  --color-gray-100: oklch(21% 0.034 264.665);
+  --color-gray-50: oklch(13% 0.028 261.692);
+  --color-blue-400: oklch(54.6% 0.245 262.881);
+  --color-emerald-400: oklch(50.8% 0.118 165.612);
+  --color-green-400: oklch(52.7% 0.154 150.069);
+  --color-orange-400: oklch(64.6% 0.222 41.116);
+  --color-yellow-400: oklch(55.4% 0.135 66.442);
+  --color-red-300: oklch(57.7% 0.245 27.325);
+  --color-red-400: oklch(50.5% 0.213 27.518);
+  --mpp-editor-bg: #ffffff;
+  --mpp-editor-header: #f3f3f3;
+  --mpp-editor-border: #e0e0e0;
+  --mpp-editor-text: #333333;
+  --mpp-editor-muted: #098658;
+  --mpp-editor-accent: #0070c1;
+}
+
+.mpp-dark {
+  color-scheme: dark;
+}
+
+/* Renkli zeminlerde (buton, rozet) yazi acik temada da beyaz kalir */
+.mpp-light
+  :is(
+    .bg-blue-500,
+    .bg-blue-600,
+    .bg-green-600,
+    .bg-red-600,
+    .bg-yellow-600,
+    .bg-emerald-600,
+    .bg-indigo-500,
+    .bg-rose-600,
+    .bg-cyan-700,
+    .hover\:bg-blue-500:hover,
+    .hover\:bg-emerald-500:hover,
+    .hover\:bg-rose-500:hover
+  ) {
+  --color-white: #ffffff;
+  color: #ffffff;
+}
+
+/* Acik temada panel golgesi daha belirgin olsun */
+.mpp-light :is(.bg-gray-900\/95, .bg-gray-900\/90) {
+  box-shadow: 0 10px 30px -10px rgb(15 23 42 / 0.25), 0 0 0 1px rgb(15 23 42 / 0.06);
+}

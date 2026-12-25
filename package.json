@@ -1,0 +1,103 @@
+{
+  "name": "modern-miniprofiler-pro",
+  "version": "0.1.0",
+  "description": "Modern MiniProfiler Pro — tarayıcıda çalışan, sürüklenebilir HTTP istek profilleyici (React, axios, fetch)",
+  "author": "Deniz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deneshiqua/modern-miniprofiler-pro.git"
+  },
+  "homepage": "https://github.com/deneshiqua/modern-miniprofiler-pro#readme",
+  "bugs": {
+    "url": "https://github.com/deneshiqua/modern-miniprofiler-pro/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/core.d.ts",
+      "import": "./dist/core.js"
+    },
+    "./axios": {
+      "types": "./dist/axios.d.ts",
+      "import": "./dist/axios.js"
+    },
+    "./fetch": {
+      "types": "./dist/fetch.d.ts",
+      "import": "./dist/fetch.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup && pnpm build:css",
+    "build:css": "tailwindcss -i src/styles/source.css -o dist/styles.raw.css && node scripts/scope-css.mjs dist/styles.raw.css dist/styles.css",
+    "dev": "tsup --watch",
+    "demo": "pnpm build:css && vite --config demo/vite.config.ts",
+    "demo:build": "pnpm build:css && vite build --config demo/vite.config.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm typecheck && pnpm test && pnpm build"
+  },
+  "peerDependencies": {
+    "axios": ">=1",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "axios": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@headlessui/react": "^2.2.2",
+    "@heroicons/react": "^2.2.0",
+    "@monaco-editor/react": "^4.7.0",
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.4",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.0",
+    "axios": "^1.9.0",
+    "jsdom": "^26.1.0",
+    "monaco-editor": "^0.52.2",
+    "postcss": "^8.5.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.4",
+    "tsup": "^8.5.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.2",
+    "vitest": "^3.1.2"
+  },
+  "keywords": [
+    "react",
+    "miniprofiler",
+    "profiler",
+    "devtools",
+    "network",
+    "http",
+    "axios",
+    "fetch",
+    "request-inspector",
+    "postman",
+    "curl"
+  ]
+}
