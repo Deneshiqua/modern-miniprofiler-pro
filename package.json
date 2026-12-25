@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deneshiqua/modern-miniprofiler-pro.git"
+    "url": "git+https://github.com/Deneshiqua/modern-miniprofiler-pro.git"
   },
   "homepage": "https://modern-miniprofiler-pro.vercel.app",
   "bugs": {
-    "url": "https://github.com/deneshiqua/modern-miniprofiler-pro/issues"
+    "url": "https://github.com/Deneshiqua/modern-miniprofiler-pro/issues"
   },
   "publishConfig": {
     "access": "public"

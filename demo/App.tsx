@@ -47,7 +47,7 @@ export const DEMO_REQUEST_GROUPS: RequestGroup[] = [
 
 const THEME_STORAGE_KEY = "mpp-demo-theme";
 const THEME_ORDER: ThemePref[] = ["system", "light", "dark"];
-export const GITHUB_URL = "https://github.com/deneshiqua/modern-miniprofiler-pro";
+export const GITHUB_URL = "https://github.com/Deneshiqua/modern-miniprofiler-pro";
 export const NPM_URL = "https://www.npmjs.com/package/modern-miniprofiler-pro";
 
 function readStoredTheme(): ThemePref {
