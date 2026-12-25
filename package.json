@@ -1,6 +1,6 @@
 {
   "name": "modern-miniprofiler-pro",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Modern MiniProfiler Pro — tarayıcıda çalışan, sürüklenebilir HTTP istek profilleyici (React, axios, fetch)",
   "author": "Deniz",
   "license": "MIT",
@@ -8,7 +8,7 @@
     "type": "git",
     "url": "git+https://github.com/deneshiqua/modern-miniprofiler-pro.git"
   },
-  "homepage": "https://github.com/deneshiqua/modern-miniprofiler-pro#readme",
+  "homepage": "https://modern-miniprofiler-pro.vercel.app",
   "bugs": {
     "url": "https://github.com/deneshiqua/modern-miniprofiler-pro/issues"
   },

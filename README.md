@@ -1,5 +1,9 @@
 # Modern MiniProfiler Pro
 
+[![npm](https://img.shields.io/npm/v/modern-miniprofiler-pro.svg)](https://www.npmjs.com/package/modern-miniprofiler-pro) [![license](https://img.shields.io/npm/l/modern-miniprofiler-pro.svg)](./LICENSE)
+
+**[Canlı demo ve dokümantasyon →](https://modern-miniprofiler-pro.vercel.app)**
+
 React için tarayıcı içi HTTP istek profilleyici. Axios ve `fetch` isteklerini yakalar; süre, durum, header, request/response gövdesi, cURL ve Postman çıktısıyla sürüklenebilir bir panelde gösterir.
 
 - Sürükle-bırak panel, köşelere yerleştirme, S / M / L ve serbest boyut
@@ -10,6 +14,7 @@ React için tarayıcı içi HTTP istek profilleyici. Axios ve `fetch` isteklerin
 - Heartbeat / polling gibi istekler için açılıp kapatılabilir istek grupları
 - Header maskeleme, payload dönüştürme, URL hariç tutma
 - Koyu / açık / sistem teması, Mono / Sans yazı tipi
+- Türkçe / İngilizce arayüz
 - Tailwind gerektirmeyen, `.mpp-root` altına kapsüllenmiş derlenmiş CSS
 - SSR güvenli, React 18 / 19
 
